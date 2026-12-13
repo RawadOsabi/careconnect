@@ -4,6 +4,8 @@ A full-stack web app where patients book visits with specialists and clinic staf
 
 Team project (2 members) for CS2111 Web Development at Effat University, 2025.
 
+**[Try the live demo](https://rawadosabi.github.io/careconnect/)** (staff login: `admin` / `CareConnect@Demo1`). GitHub Pages can't run PHP, so the demo is a browser version of the same pages and sample data: bookings and changes are saved only in your own browser. The PHP and MySQL code in this repo is the real project.
+
 ![CareConnect home page](docs/screenshots/clinic-home.jpg)
 
 ## Features
